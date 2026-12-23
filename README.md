@@ -31,6 +31,7 @@ let neotech = Engineer {
 | :-- | :-- |
 | ⚙️ **[CamCraft](https://github.com/NeoTech/Camcraft)** | CAM for CNC mills and lathes: 3D model in, G-code out |
 | 👻 **[Ghostpane](https://github.com/NeoTech/ghostpane)** | tmux-style panes for Windows 11 desktop windows |
+| 🚦 **[GH Local Proxy](https://github.com/NeoTech/gh-local-proxy)** | Work on GitHub projects locally, push everything later |
 | 🚇 **[rs-rok](https://github.com/NeoTech/rsrok)** | ngrok-style tunnels through your own Cloudflare Worker |
 | 🐝 **[agent-swarm](https://github.com/NeoTech/agent-swarm)** | Coordination broker for coding agents sharing a project |
 | 📈 **[vllm-tui](https://github.com/NeoTech/vllm-tui)** | Live terminal dashboard for vLLM servers |
@@ -58,6 +59,17 @@ Win+Shift+arrows   move the window to the next pane
 ```
 
 Split the screen, lock programs into panes and move them around from the keyboard. Each virtual desktop has its own layout, and `ghostctl` scripts all of it. Quit, and every window stays where it is.
+
+### 🚦 GH Local Proxy
+
+[![Release](https://img.shields.io/github/v/release/NeoTech/gh-local-proxy)](https://github.com/NeoTech/gh-local-proxy/releases/latest)
+
+```sh
+glp work-locally on              # gh repo create now stays on this computer
+glp repo push-all my-idea        # play it all back to GitHub
+```
+
+Sits between `gh`, `git push` and GitHub. It shows what your coding agents send, stays under the rate limits, and keeps pushes on your computer until you send them. Local repositories get issues, pull requests and workflows too. There is an egui app for Windows and a CLI for Windows and Linux.
 
 ### 🚇 rs-rok
 

@@ -1,7 +1,7 @@
 # NeoTech
 
-**DevOps and platform engineer by day. Contraptioneer and maker by night.**
-I write Rust for machines that cut metal, desktops that need taming, and coding agents that need supervision.
+**Security solutions architect and DevSecOps tech lead by day. Contraptioneer and maker by night.**
+I build automation-first platforms for places with strict rules, and write Rust for machines that cut metal, desktops that need taming, and coding agents that need supervision.
 
 ## At a glance
 
@@ -9,15 +9,18 @@ I write Rust for machines that cut metal, desktops that need taming, and coding 
 let neotech = Engineer {
     based_in:   "Sweden",
     runs:       "Roughedge Machineworks",
-    experience: "20+ years, from PHP shops to Kubernetes platforms",
-    been:       ["freelancer", "lead developer", "CTO", "platform engineer"],
-    industries: ["e-commerce", "fintech", "media", "healthcare"],
+    shipping:   "since 1999, from PHP sites to regulated platforms",
+    been:       ["founder", "CTO", "code coach", "platform engineer"],
+    led:        "teams of up to 18 engineers",
+    industries: ["finance", "e-commerce", "media", "healthcare"],
 
-    writes:     ["Rust", "TypeScript", "Node.js", "Python", "Bash"],
-    operates:   ["Kubernetes", "Terraform", "Docker", "Linux", "Azure", "AWS"],
-    cares_for:  ["CI/CD", "security", "compliance", "boring deployments"],
+    writes:     ["Rust", "Go", "TypeScript", "Python", "Bash"],
+    operates:   ["Kubernetes", "Terraform", "Ansible", "GitOps"],
+    deploys_to: ["AWS", "Azure", "OpenStack", "on-prem"],
+    secures:    ["ISO 27001", "SOC 2", "GDPR", "PCI"],
+    runs_ai:    ["local models on DGX Spark", "AWS Bedrock", "agents"],
 
-    off_hours:  ["CNC", "CAD/CAM", "lasers", "local LLMs"],
+    off_hours:  ["CNC", "CAD/CAM", "lasers"],
     speaks:     ["Swedish", "English"],
 };
 ```

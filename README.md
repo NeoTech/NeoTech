@@ -48,12 +48,12 @@ CamCraft is built with many coding agents working side by side. These are the to
 
 | Project | What it does |
 | :-- | :-- |
-| 🏠 **[homebase](https://github.com/NeoTech/homebase)** | Makes one Linux server ready for several agents: tools, folders and logins |
-| 🐝 **[agent-swarm](https://github.com/NeoTech/agent-swarm)** | `coor`: a shared channel, issue leases, review locks and a merge queue, on your own Cloudflare account |
-| 🐓 **[roost](https://github.com/NeoTech/roost)** | Brings agent sessions back after a crash or a reboot: same tmux pane, same conversation |
-| 🚥 **[buildq](https://github.com/NeoTech/buildq)** | Lets all builds share one pool of threads, and slows them down when memory, disk or heat gets tight |
-| 📈 **[vllm-tui](https://github.com/NeoTech/vllm-tui)** | Live terminal dashboard for vLLM servers: throughput, latency, KV cache and speculative decoding |
-| 🏛️ **[rusty-council](https://github.com/NeoTech/rusty-council)** | Terminal group chat where several AI agents argue with you, then build the result together |
+| **[homebase](https://github.com/NeoTech/homebase)** | Makes one Linux server ready for several agents: tools, folders and logins |
+| **[agent-swarm](https://github.com/NeoTech/agent-swarm)** | `coor`: a shared channel, issue leases, review locks and a merge queue, on your own Cloudflare account |
+| **[roost](https://github.com/NeoTech/roost)** | Brings agent sessions back after a crash or a reboot: same tmux pane, same conversation |
+| **[buildq](https://github.com/NeoTech/buildq)** | Lets all builds share one pool of threads, and slows them down when memory, disk or heat gets tight |
+| **[vllm-tui](https://github.com/NeoTech/vllm-tui)** | Live terminal dashboard for vLLM servers: throughput, latency, KV cache and speculative decoding |
+| **[rusty-council](https://github.com/NeoTech/rusty-council)** | Terminal group chat where several AI agents argue with you, then build the result together |
 
 ```sh
 buildq cargo test                # wait for a turn, then share the threads
@@ -67,9 +67,10 @@ vllm-tui -u gpu-box:18300        # is the model server keeping up?
 
 | Project | What it does |
 | :-- | :-- |
-| 👻 **[Ghostpane](https://github.com/NeoTech/ghostpane)** | tmux-style panes for Windows 11 desktop windows, with a layout for each virtual desktop |
-| 🚦 **[GH Local Proxy](https://github.com/NeoTech/gh-local-proxy)** | Work on GitHub projects locally, issues and pull requests too, and push everything later |
-| 🚇 **[rs-rok](https://github.com/NeoTech/rsrok)** | ngrok-style tunnels through your own Cloudflare Worker, or self-hosted in Docker |
+| **[Ghostpane](https://github.com/NeoTech/ghostpane)** | tmux-style panes for Windows 11 desktop windows, with a layout for each virtual desktop |
+| **[GH Local Proxy](https://github.com/NeoTech/gh-local-proxy)** | Work on GitHub projects locally, issues and pull requests too, and push everything later |
+| **[rs-rok](https://github.com/NeoTech/rsrok)** | ngrok-style tunnels through your own Cloudflare Worker, or self-hosted in Docker |
+| **[issues-board](https://github.com/NeoTech/github-project-tui)** | This tool allows for tracking your issues, prs and roadmaps from a TUI, alot of other features as well. |
 
 ```sh
 glp work-locally on              # gh repo create now stays on this computer

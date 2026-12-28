@@ -27,7 +27,7 @@ let neotech = Engineer {
 
 ## Rust projects
 
-Three things keep me busy: the workshop, the coding agents, and everything around the desk.
+Four things keep me busy: the workshop, the electronics bench, the coding agents, and everything around the desk.
 
 ### ⚙️ In the workshop: CamCraft
 
@@ -41,6 +41,17 @@ Three things keep me busy: the workshop, the coding agents, and everything aroun
 Every toolpath is checked against the part, stock and fixtures before it can be posted. It is pre-1.0, so dry-run before you cut metal.
 
 [Website](https://www.camcraft.cc/) · [Download](https://www.camcraft.cc/download/) · [Video tutorials](https://www.youtube.com/@CamCraftTutorials/)
+
+### 🔌 On the electronics bench: kicad-agent
+
+**[kicad-agent](https://github.com/NeoTech/kicad-agent)** lets a coding agent design circuit boards in KiCad 10: JSON in, JSON out. It finds real parts, draws the schematic, places and routes two-layer boards, and writes the order files.
+
+KiCad checks each step, and order files only come out when the checks have no errors. It runs on Linux, or inside the KiCad container. It is new, so have a person look at a board before you order it.
+
+```sh
+kicad-agent part_search '{"query":"100nF 0402 X7R"}'
+kicad-agent check '{"project":"/work/led"}'
+```
 
 ### 🤖 Running a crew of coding agents
 
